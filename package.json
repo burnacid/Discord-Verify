@@ -1,6 +1,6 @@
 {
   "name": "discord-verify",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -34,6 +34,7 @@
     "typescript": "^5.7.2"
   },
   "overrides": {
-    "deepmerge-ts": "^8.0.0"
+    "deepmerge-ts": "^8.0.0",
+    "effect": "^3.22.6"
   }
 }
