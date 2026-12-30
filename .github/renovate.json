@@ -1,0 +1,54 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "One weekly pull request for updates within the allowed version ranges, one for the rest. Security fixes come right away. Nothing is merged automatically.",
+  "extends": [
+    "config:recommended"
+  ],
+  "baseBranchPatterns": [
+    "development"
+  ],
+  "timezone": "Europe/Amsterdam",
+  "schedule": [
+    "* 0-7 * * 1"
+  ],
+  "labels": [
+    "dependencies"
+  ],
+  "minimumReleaseAge": "3 days",
+  "internalChecksFilter": "strict",
+  "rangeStrategy": "replace",
+  "lockFileMaintenance": {
+    "description": "Also updates indirect packages. Without the null, the 3 days above would hold this back forever.",
+    "enabled": true,
+    "schedule": [
+      "* 0-7 * * 1"
+    ],
+    "minimumReleaseAge": null
+  },
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": [
+      "dependencies",
+      "security"
+    ]
+  },
+  "packageRules": [
+    {
+      "description": "Everything except major versions goes in one pull request.",
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "pin",
+        "digest"
+      ],
+      "groupName": "minor and patch updates"
+    },
+    {
+      "description": "Major versions wait on the Dependency Dashboard until you tick them.",
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "dependencyDashboardApproval": true
+    }
+  ]
+}
