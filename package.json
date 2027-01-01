@@ -16,7 +16,7 @@
     "prisma:studio": "prisma studio"
   },
   "dependencies": {
-    "@prisma/client": "^6.1.0",
+    "@prisma/client": "^7.0.0",
     "discord.js": "^14.16.3",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
@@ -29,7 +29,7 @@
     "@types/express": "^4.17.21",
     "@types/express-session": "^1.19.0",
     "@types/node": "^22.10.2",
-    "prisma": "^6.19.3",
+    "prisma": "^8.0.0",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   },
